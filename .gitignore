@@ -1,0 +1,19 @@
+# 忽略一切凭证、日志、运行产物
+.env
+runs/
+*.log
+
+# 比赛手册提取产物（组委会文档，不随仓库发布）
+_pdf/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
